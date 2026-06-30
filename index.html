@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#8edbd1">
+  <meta name="description" content="Explore a playful coastal world in 3D.">
+  <title>Coastal World — Explore</title>
+  <link rel="icon" href="./icons/favicon_dark.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./hero.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="hero">
+    <div id="world" aria-label="Interactive 3D coastal world"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Coastal World home">
+        <span class="brand-mark">C</span>
+        <span>COASTAL<br>WORLD</span>
+      </a>
+      <span class="status"><i></i> LIVE WORLD</span>
+    </header>
+
+    <section class="intro" aria-labelledby="hero-title">
+      <p class="eyebrow">A WORLD AT THE WATER'S EDGE</p>
+      <h1 id="hero-title">Wander somewhere<br><em>unexpected.</em></h1>
+      <p class="lede">A tiny coastal world, open for exploration.<br class="desktop"> Pick a direction and see where it takes you.</p>
+      <button id="explore" class="explore">START EXPLORING <span>→</span></button>
+    </section>
+
+    <div class="controls" aria-label="Movement controls">
+      <div class="keys" aria-hidden="true">
+        <span></span><kbd>W</kbd><span></span>
+        <kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>
+      </div>
+      <p><strong>MOVE AROUND</strong><br>WASD or arrow keys</p>
+    </div>
+
+    <div id="joystick" class="joystick" aria-label="Touch movement control">
+      <div class="stick"></div>
+    </div>
+
+    <div id="loader" class="loader" role="status">
+      <span></span>
+      <p>BUILDING THE COAST</p>
+    </div>
+    <div class="shade"></div>
+  </main>
+  <script type="module" src="./hero.js"></script>
+</body>
+</html>

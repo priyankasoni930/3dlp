@@ -1,0 +1,17 @@
+{
+	"short_name": "Coastal World",
+	"name": "Coastal World — Explore",
+	"description": "Explore a playful coastal world in 3D.",
+	"start_url": "./",
+	"background_color": "#8edbd1",
+	"theme_color": "#8edbd1",
+	"orientation": "any",
+	"icons": [
+		{
+			"src": "./icons/icon_192.png",
+			"type": "image/png",
+			"sizes": "192x192"
+		}
+	],
+	"display": "fullscreen"
+}
